@@ -1,6 +1,6 @@
 # Claude usage ledger — what the plan saves
 
-*Generated 2026-12-01 23:46 CST — refreshed on every status push and nightly at 23:45.*
+*Generated 2026-12-02 23:45 CST — refreshed on every status push and nightly at 23:45.*
 
 Daily API-equivalent value of all Claude Code usage on this machine,
 from local transcripts, priced at each model's true API rate
@@ -14,12 +14,13 @@ subscription usage bills $0, so this is what the plan absorbs.
 | API-equivalent, month to date | **$0.00** |
 | Plan cost | $200.00/mo |
 | Coverage multiple | **0.0×** the subscription price |
-| Days recorded | 1 |
+| Days recorded | 2 |
 
 ## Daily log
 
 | Date | Calls | Output tokens | Models (API-equivalent) | Day total |
 |---|---:|---:|---|---:|
+| 2026-12-02 | 0 | 0 |  | **$0.00** |
 | 2026-12-01 | 0 | 0 |  | **$0.00** |
 | 2026-11-30 | 1 | 2 | Sonnet $0 | **$0.17** |
 | 2026-11-29 | 119 | 83,631 | Opus $41, Sonnet $0 | **$41.40** |
@@ -176,9 +177,9 @@ subscription usage bills $0, so this is what the plan absorbs.
 | 2026-06-30 | 199 | 86,295 | Haiku $4 | **$3.72** |
 | 2026-06-29 | 326 | 121,033 | Haiku $4 | **$3.85** |
 
-All-time recorded: **$20,615.91** across 155 day(s).
+All-time recorded: **$20,615.91** across 156 day(s).
 
-## Breakdown — 2026-12-01
+## Breakdown — 2026-12-02
 
 | Model | Calls | Uncached in | Cache write | Cache read | Output | Cost |
 |---|---:|---:|---:|---:|---:|---:|
